@@ -16,6 +16,9 @@ bun dev
 
 Open https://hyouem-qr-generator.vercel.app/ with your browser to see the result.
 
+<img width="1919" height="907" alt="Captura de tela 2026-05-12 180246" src="https://github.com/user-attachments/assets/1dd205a5-c201-471d-9932-8fc5e09ddfba" />
+
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
